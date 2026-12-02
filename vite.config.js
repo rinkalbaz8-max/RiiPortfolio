@@ -1,2 +1,21 @@
 import { defineConfig } from 'vite';
-export default defineConfig({base:'./', server:{host:'127.0.0.1',port:5173}, build:{target:'es2020'}});
+
+export default defineConfig({
+  base: './',
+  server: {
+    host: '127.0.0.1',
+    port: 5173,
+  },
+  build: {
+    target: 'es2020',
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          three: ['three'],
+          gsap: ['gsap'],
+          react: ['react', 'react-dom'],
+        },
+      },
+    },
+  },
+});

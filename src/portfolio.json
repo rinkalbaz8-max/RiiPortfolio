@@ -337,6 +337,38 @@
       ],
       "enabled": true,
       "category": "campaign"
+    },
+    {
+      "id": "sproute-web",
+      "title": "Sproute / Café website",
+      "group": "web",
+      "tag": "Independent website concept · Responsive UI",
+      "description": "A complete responsive café concept with a filterable menu, sample order bag, brand story and reservation-preview flow.",
+      "demo": "demos/sproute.html",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/sproute-web-preview.webp",
+          "poster": "assets/sproute-web-preview.webp"
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "nova-web",
+      "title": "Nova Lens / Studio website",
+      "group": "web",
+      "tag": "Independent website concept · Responsive UI",
+      "description": "A complete responsive studio concept with an identity gallery, service pages within the site, creative process and project enquiry preview.",
+      "demo": "demos/nova.html",
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/nova-web-preview.webp",
+          "poster": "assets/nova-web-preview.webp"
+        }
+      ],
+      "enabled": true
     }
   ]
 }

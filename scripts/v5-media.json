@@ -1,0 +1,56 @@
+{
+  "mobile": {
+    "sproute-web": "assets/sproute-mobile-preview.webp",
+    "nova-web": "assets/nova-mobile-preview.webp"
+  },
+  "screening": {
+    "assets/marothiya-1.mp4": {
+      "preview": "assets/screening-marothiya-1.webp",
+      "previewTime": 7.58
+    },
+    "assets/marothiya-2.mp4": {
+      "preview": "assets/screening-marothiya-2.webp",
+      "previewTime": 4.78
+    },
+    "assets/marothiya-3.mp4": {
+      "preview": "assets/screening-marothiya-3.webp",
+      "previewTime": 3.96
+    },
+    "assets/marothiya-4.mp4": {
+      "preview": "assets/screening-marothiya-4.webp",
+      "previewTime": 0.91
+    },
+    "assets/sk-1.mp4": {
+      "preview": "assets/screening-sk-1.webp",
+      "previewTime": 2.78
+    },
+    "assets/sk-2.mp4": {
+      "preview": "assets/screening-sk-2.webp",
+      "previewTime": 10.56
+    },
+    "assets/sk-3.mp4": {
+      "preview": "assets/screening-sk-3.webp",
+      "previewTime": 10.08
+    },
+    "assets/sk-4.mp4": {
+      "preview": "assets/screening-sk-4.webp",
+      "previewTime": 9.16
+    },
+    "assets/vision-1.mp4": {
+      "preview": "assets/screening-vision-1.webp",
+      "previewTime": 10.02
+    },
+    "assets/tap-maps.mp4": {
+      "preview": "assets/screening-tap-maps.webp",
+      "previewTime": 9.93
+    },
+    "assets/tap-qr.mp4": {
+      "preview": "assets/screening-tap-qr.webp",
+      "previewTime": 79.81
+    },
+    "assets/fashion.mp4": {
+      "preview": "assets/screening-fashion.webp",
+      "previewTime": 1.04
+    }
+  }
+}

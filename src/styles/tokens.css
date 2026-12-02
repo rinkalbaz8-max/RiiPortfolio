@@ -1,0 +1,27 @@
+:root {
+  /* Core Studio Palette */
+  --ink: #141413;
+  --ink-elevated: #1c1d1a;
+  --ivory: #f2efe8;
+  --ivory-soft: #e6e2d8;
+  --titanium: #b9b5ab;
+  --lime: #d4fa56;
+  --graphite: #373832;
+
+  /* Semantic Rules & Contrast */
+  --rule-dark: rgba(242, 239, 232, 0.14);
+  --rule-light: rgba(20, 20, 19, 0.15);
+  --muted-on-dark: #a6a399;
+  --muted-on-light: #56564f;
+
+  /* Typography */
+  --font-display: 'Syne', 'Space Grotesk Variable', sans-serif;
+  --font-grotesk: 'Space Grotesk Variable', sans-serif;
+  --font-body: 'Manrope Variable', sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* Layout Rhythm */
+  --gutter: clamp(18px, 4.5vw, 76px);
+  --nav-h: 72px;
+  --max-width: 1520px;
+}
